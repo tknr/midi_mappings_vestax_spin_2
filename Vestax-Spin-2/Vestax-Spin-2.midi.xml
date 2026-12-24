@@ -1,0 +1,1387 @@
+<?xml version='1.0' encoding='utf-8'?>
+<MixxxMIDIPreset schemaVersion="1" mixxxVersion="2.5.0+">
+  <info>
+    <name>Vestax Spin 2 (XMOS)</name>
+    <author>Spin 2 Mixxx mapping</author>
+    <description>Two decks, touch jogs, loop rolls, hotcues, two effects units and 12 samplers. Based on the Vestax Spin 2 djay mapping and Kassidy's Traktor TSI.</description>
+  </info>
+  <controller id="XMOS Spin 2">
+    <scriptfiles>
+      <file filename="Vestax-Spin-2-scripts.js" functionprefix="VestaxSpin2" />
+    </scriptfiles>
+    <controls>
+      <control>
+        <group>[Master]</group>
+        <key>crossfader</key>
+        <description>crossfade</description>
+        <status>0xB4</status>
+        <midino>0x10</midino>
+        <options>
+          <Soft-takeover />
+        </options>
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>volume</key>
+        <description>lineVolume1</description>
+        <status>0xB0</status>
+        <midino>0x1C</midino>
+        <options>
+          <Soft-takeover />
+        </options>
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>volume</key>
+        <description>lineVolume2</description>
+        <status>0xB1</status>
+        <midino>0x16</midino>
+        <options>
+          <Soft-takeover />
+        </options>
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>monitorActive1</description>
+        <status>0x90</status>
+        <midino>0x32</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>monitorActive1</description>
+        <status>0x80</status>
+        <midino>0x32</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>monitorActive2</description>
+        <status>0x91</status>
+        <midino>0x32</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>monitorActive2</description>
+        <status>0x81</status>
+        <midino>0x32</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[App]</group>
+        <key>VestaxSpin2.globalButton</key>
+        <description>modifier</description>
+        <status>0x92</status>
+        <midino>0x20</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[App]</group>
+        <key>VestaxSpin2.globalButton</key>
+        <description>modifier</description>
+        <status>0x82</status>
+        <midino>0x20</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Library]</group>
+        <key>VestaxSpin2.globalButton</key>
+        <description>libraryUp</description>
+        <status>0x92</status>
+        <midino>0x21</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Library]</group>
+        <key>VestaxSpin2.globalButton</key>
+        <description>libraryUp</description>
+        <status>0x82</status>
+        <midino>0x21</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Library]</group>
+        <key>VestaxSpin2.globalButton</key>
+        <description>libraryDown</description>
+        <status>0x92</status>
+        <midino>0x22</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Library]</group>
+        <key>VestaxSpin2.globalButton</key>
+        <description>libraryDown</description>
+        <status>0x82</status>
+        <midino>0x22</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Library]</group>
+        <key>VestaxSpin2.globalButton</key>
+        <description>load1</description>
+        <status>0x92</status>
+        <midino>0x23</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Library]</group>
+        <key>VestaxSpin2.globalButton</key>
+        <description>load1</description>
+        <status>0x82</status>
+        <midino>0x23</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Library]</group>
+        <key>VestaxSpin2.globalButton</key>
+        <description>load2</description>
+        <status>0x92</status>
+        <midino>0x24</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Library]</group>
+        <key>VestaxSpin2.globalButton</key>
+        <description>load2</description>
+        <status>0x82</status>
+        <midino>0x24</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Recording]</group>
+        <key>VestaxSpin2.globalButton</key>
+        <description>recording</description>
+        <status>0x92</status>
+        <midino>0x25</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Recording]</group>
+        <key>VestaxSpin2.globalButton</key>
+        <description>recording</description>
+        <status>0x82</status>
+        <midino>0x25</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>playPause</description>
+        <status>0x90</status>
+        <midino>0x2E</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>playPause</description>
+        <status>0x80</status>
+        <midino>0x2E</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>startPoint</description>
+        <status>0x90</status>
+        <midino>0x2F</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>startPoint</description>
+        <status>0x80</status>
+        <midino>0x2F</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>gotoBeginning</description>
+        <status>0x90</status>
+        <midino>0x30</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>gotoBeginning</description>
+        <status>0x80</status>
+        <midino>0x30</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>bpmSync</description>
+        <status>0x90</status>
+        <midino>0x31</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>bpmSync</description>
+        <status>0x80</status>
+        <midino>0x31</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>scratchingMode</description>
+        <status>0x90</status>
+        <midino>0x3B</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>scratchingMode</description>
+        <status>0x80</status>
+        <midino>0x3B</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>VestaxSpin2.jog</key>
+        <description>scratchingMove</description>
+        <status>0xB2</status>
+        <midino>0x10</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>jogSeekModeToggle</description>
+        <status>0x90</status>
+        <midino>0x2D</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>jogSeekModeToggle</description>
+        <status>0x80</status>
+        <midino>0x2D</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>VestaxSpin2.strip</key>
+        <description>scrubbing</description>
+        <status>0xB0</status>
+        <midino>0x1D</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>rate</key>
+        <description>speed</description>
+        <status>0xB0</status>
+        <midino>0x1B</midino>
+        <options>
+          <Invert />
+          <Soft-takeover />
+        </options>
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>pitchBendMinus</description>
+        <status>0x90</status>
+        <midino>0x20</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>pitchBendMinus</description>
+        <status>0x80</status>
+        <midino>0x20</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>pitchBendPlus</description>
+        <status>0x90</status>
+        <midino>0x21</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>pitchBendPlus</description>
+        <status>0x80</status>
+        <midino>0x21</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>VestaxSpin2.fxKnob</key>
+        <description>fx1ParameterValue</description>
+        <status>0xB0</status>
+        <midino>0x10</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>fx1Enabled</description>
+        <status>0x90</status>
+        <midino>0x22</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>fx1Enabled</description>
+        <status>0x80</status>
+        <midino>0x22</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>autoLoopDurationHalf</description>
+        <status>0x90</status>
+        <midino>0x23</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>autoLoopDurationHalf</description>
+        <status>0x80</status>
+        <midino>0x23</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>autoLoopOnOff</description>
+        <status>0x90</status>
+        <midino>0x24</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>autoLoopOnOff</description>
+        <status>0x80</status>
+        <midino>0x24</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>autoLoopDurationDouble</description>
+        <status>0x90</status>
+        <midino>0x25</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>autoLoopDurationDouble</description>
+        <status>0x80</status>
+        <midino>0x25</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>bounceLoop0125BeatInterval</description>
+        <status>0x90</status>
+        <midino>0x26</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>bounceLoop0125BeatInterval</description>
+        <status>0x80</status>
+        <midino>0x26</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>bounceLoop025BeatInterval</description>
+        <status>0x90</status>
+        <midino>0x27</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>bounceLoop025BeatInterval</description>
+        <status>0x80</status>
+        <midino>0x27</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>bounceLoop05BeatInterval</description>
+        <status>0x90</status>
+        <midino>0x28</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>bounceLoop05BeatInterval</description>
+        <status>0x80</status>
+        <midino>0x28</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>cueOrJumpIfAlreadySet1</description>
+        <status>0x90</status>
+        <midino>0x2A</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>cueOrJumpIfAlreadySet1</description>
+        <status>0x80</status>
+        <midino>0x2A</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>cueOrJumpIfAlreadySet2</description>
+        <status>0x90</status>
+        <midino>0x2B</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>cueOrJumpIfAlreadySet2</description>
+        <status>0x80</status>
+        <midino>0x2B</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>cueOrJumpIfAlreadySet3</description>
+        <status>0x90</status>
+        <midino>0x2C</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>cueOrJumpIfAlreadySet3</description>
+        <status>0x80</status>
+        <midino>0x2C</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>toggleSamplerShown</description>
+        <status>0x90</status>
+        <midino>0x33</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>toggleSamplerShown</description>
+        <status>0x80</status>
+        <midino>0x33</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>playingConsideringHoldSetting</description>
+        <status>0x90</status>
+        <midino>0x62</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>playingConsideringHoldSetting</description>
+        <status>0x80</status>
+        <midino>0x62</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>playingConsideringHoldSetting</description>
+        <status>0x90</status>
+        <midino>0x63</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>playingConsideringHoldSetting</description>
+        <status>0x80</status>
+        <midino>0x63</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>playingConsideringHoldSetting</description>
+        <status>0x90</status>
+        <midino>0x64</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>playingConsideringHoldSetting</description>
+        <status>0x80</status>
+        <midino>0x64</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>playingConsideringHoldSetting</description>
+        <status>0x90</status>
+        <midino>0x65</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>playingConsideringHoldSetting</description>
+        <status>0x80</status>
+        <midino>0x65</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>playingConsideringHoldSetting</description>
+        <status>0x90</status>
+        <midino>0x66</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>playingConsideringHoldSetting</description>
+        <status>0x80</status>
+        <midino>0x66</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>playingConsideringHoldSetting</description>
+        <status>0x90</status>
+        <midino>0x67</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>playingConsideringHoldSetting</description>
+        <status>0x80</status>
+        <midino>0x67</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>pregain</key>
+        <description>gain</description>
+        <status>0xB0</status>
+        <midino>0x11</midino>
+        <options>
+          <Soft-takeover />
+        </options>
+      </control>
+      <control>
+        <group>[EqualizerRack1_[Channel1]_Effect1]</group>
+        <key>parameter3</key>
+        <description>highEQ</description>
+        <status>0xB0</status>
+        <midino>0x12</midino>
+        <options>
+          <Soft-takeover />
+        </options>
+      </control>
+      <control>
+        <group>[EqualizerRack1_[Channel1]_Effect1]</group>
+        <key>parameter2</key>
+        <description>midEQ</description>
+        <status>0xB0</status>
+        <midino>0x13</midino>
+        <options>
+          <Soft-takeover />
+        </options>
+      </control>
+      <control>
+        <group>[EqualizerRack1_[Channel1]_Effect1]</group>
+        <key>parameter1</key>
+        <description>lowEQ</description>
+        <status>0xB0</status>
+        <midino>0x14</midino>
+        <options>
+          <Soft-takeover />
+        </options>
+      </control>
+      <control>
+        <group>[QuickEffectRack1_[Channel1]]</group>
+        <key>super1</key>
+        <description>filter</description>
+        <status>0xB0</status>
+        <midino>0x1A</midino>
+        <options>
+          <Soft-takeover />
+        </options>
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>playPause</description>
+        <status>0x91</status>
+        <midino>0x2E</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>playPause</description>
+        <status>0x81</status>
+        <midino>0x2E</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>startPoint</description>
+        <status>0x91</status>
+        <midino>0x2F</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>startPoint</description>
+        <status>0x81</status>
+        <midino>0x2F</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>gotoBeginning</description>
+        <status>0x91</status>
+        <midino>0x30</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>gotoBeginning</description>
+        <status>0x81</status>
+        <midino>0x30</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>bpmSync</description>
+        <status>0x91</status>
+        <midino>0x31</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>bpmSync</description>
+        <status>0x81</status>
+        <midino>0x31</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>scratchingMode</description>
+        <status>0x91</status>
+        <midino>0x3B</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>scratchingMode</description>
+        <status>0x81</status>
+        <midino>0x3B</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>VestaxSpin2.jog</key>
+        <description>scratchingMove</description>
+        <status>0xB2</status>
+        <midino>0x11</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>jogSeekModeToggle</description>
+        <status>0x91</status>
+        <midino>0x2D</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>jogSeekModeToggle</description>
+        <status>0x81</status>
+        <midino>0x2D</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>VestaxSpin2.strip</key>
+        <description>scrubbing</description>
+        <status>0xB1</status>
+        <midino>0x17</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>rate</key>
+        <description>speed</description>
+        <status>0xB1</status>
+        <midino>0x11</midino>
+        <options>
+          <Invert />
+          <Soft-takeover />
+        </options>
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>pitchBendMinus</description>
+        <status>0x91</status>
+        <midino>0x20</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>pitchBendMinus</description>
+        <status>0x81</status>
+        <midino>0x20</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>pitchBendPlus</description>
+        <status>0x91</status>
+        <midino>0x21</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>pitchBendPlus</description>
+        <status>0x81</status>
+        <midino>0x21</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>VestaxSpin2.fxKnob</key>
+        <description>fx1ParameterValue</description>
+        <status>0xB1</status>
+        <midino>0x14</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>fx1Enabled</description>
+        <status>0x91</status>
+        <midino>0x22</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>fx1Enabled</description>
+        <status>0x81</status>
+        <midino>0x22</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>autoLoopDurationHalf</description>
+        <status>0x91</status>
+        <midino>0x23</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>autoLoopDurationHalf</description>
+        <status>0x81</status>
+        <midino>0x23</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>autoLoopOnOff</description>
+        <status>0x91</status>
+        <midino>0x24</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>autoLoopOnOff</description>
+        <status>0x81</status>
+        <midino>0x24</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>autoLoopDurationDouble</description>
+        <status>0x91</status>
+        <midino>0x25</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>autoLoopDurationDouble</description>
+        <status>0x81</status>
+        <midino>0x25</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>bounceLoop0125BeatInterval</description>
+        <status>0x91</status>
+        <midino>0x26</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>bounceLoop0125BeatInterval</description>
+        <status>0x81</status>
+        <midino>0x26</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>bounceLoop025BeatInterval</description>
+        <status>0x91</status>
+        <midino>0x27</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>bounceLoop025BeatInterval</description>
+        <status>0x81</status>
+        <midino>0x27</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>bounceLoop05BeatInterval</description>
+        <status>0x91</status>
+        <midino>0x28</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>bounceLoop05BeatInterval</description>
+        <status>0x81</status>
+        <midino>0x28</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>cueOrJumpIfAlreadySet1</description>
+        <status>0x91</status>
+        <midino>0x2A</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>cueOrJumpIfAlreadySet1</description>
+        <status>0x81</status>
+        <midino>0x2A</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>cueOrJumpIfAlreadySet2</description>
+        <status>0x91</status>
+        <midino>0x2B</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>cueOrJumpIfAlreadySet2</description>
+        <status>0x81</status>
+        <midino>0x2B</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>cueOrJumpIfAlreadySet3</description>
+        <status>0x91</status>
+        <midino>0x2C</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>cueOrJumpIfAlreadySet3</description>
+        <status>0x81</status>
+        <midino>0x2C</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>toggleSamplerShown</description>
+        <status>0x91</status>
+        <midino>0x33</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>toggleSamplerShown</description>
+        <status>0x81</status>
+        <midino>0x33</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>playingConsideringHoldSetting</description>
+        <status>0x91</status>
+        <midino>0x62</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>playingConsideringHoldSetting</description>
+        <status>0x81</status>
+        <midino>0x62</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>playingConsideringHoldSetting</description>
+        <status>0x91</status>
+        <midino>0x63</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>playingConsideringHoldSetting</description>
+        <status>0x81</status>
+        <midino>0x63</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>playingConsideringHoldSetting</description>
+        <status>0x91</status>
+        <midino>0x64</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>playingConsideringHoldSetting</description>
+        <status>0x81</status>
+        <midino>0x64</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>playingConsideringHoldSetting</description>
+        <status>0x91</status>
+        <midino>0x65</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>playingConsideringHoldSetting</description>
+        <status>0x81</status>
+        <midino>0x65</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>playingConsideringHoldSetting</description>
+        <status>0x91</status>
+        <midino>0x66</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>playingConsideringHoldSetting</description>
+        <status>0x81</status>
+        <midino>0x66</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>playingConsideringHoldSetting</description>
+        <status>0x91</status>
+        <midino>0x67</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>VestaxSpin2.deckButton</key>
+        <description>playingConsideringHoldSetting</description>
+        <status>0x81</status>
+        <midino>0x67</midino>
+        <options>
+          <Script-Binding />
+        </options>
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>pregain</key>
+        <description>gain</description>
+        <status>0xB1</status>
+        <midino>0x1C</midino>
+        <options>
+          <Soft-takeover />
+        </options>
+      </control>
+      <control>
+        <group>[EqualizerRack1_[Channel2]_Effect1]</group>
+        <key>parameter3</key>
+        <description>highEQ</description>
+        <status>0xB1</status>
+        <midino>0x13</midino>
+        <options>
+          <Soft-takeover />
+        </options>
+      </control>
+      <control>
+        <group>[EqualizerRack1_[Channel2]_Effect1]</group>
+        <key>parameter2</key>
+        <description>midEQ</description>
+        <status>0xB1</status>
+        <midino>0x12</midino>
+        <options>
+          <Soft-takeover />
+        </options>
+      </control>
+      <control>
+        <group>[EqualizerRack1_[Channel2]_Effect1]</group>
+        <key>parameter1</key>
+        <description>lowEQ</description>
+        <status>0xB1</status>
+        <midino>0x15</midino>
+        <options>
+          <Soft-takeover />
+        </options>
+      </control>
+      <control>
+        <group>[QuickEffectRack1_[Channel2]]</group>
+        <key>super1</key>
+        <description>filter</description>
+        <status>0xB1</status>
+        <midino>0x1B</midino>
+        <options>
+          <Soft-takeover />
+        </options>
+      </control>
+    </controls>
+  </controller>
+</MixxxMIDIPreset>
