@@ -1,1 +1,1 @@
-# mixxx_midi_mappings
+# midi_mappings_vestax_spin_2
