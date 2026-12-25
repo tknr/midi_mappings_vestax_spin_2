@@ -1,0 +1,23 @@
+@file,1,Vestax MIDI In
+PlayPause,,Button,,902E,912E,,,,,,,,Fast;,PlayPause
+Cue,,Button,,902F,912F,,,,,,,,Fast;,Cue
+Sync,,Button,,9031,9131,,,,,,,,Fast;,Sync
+HeadphoneCue,,Button,,9032,9132,,,,,,,,Fast;,HeadphoneCue
+PitchBendDown,,Button,,9020,9120,,,,,,,,Fast;,PitchBendDown
+PitchBendUp,,Button,,9021,9121,,,,,,,,Fast;,PitchBendUp
+LoopHalf,,Button,,9023,9123,,,,,,,,Fast;,LoopHalf
+4BeatLoop,,Button,,9024,9124,,,,,,,,Fast;,4BeatLoop
+LoopDouble,,Button,,9025,9125,,,,,,,,Fast;,LoopDouble
+PAD1_HotCue,,Pad,,902A,912A,,,,,,,,Fast;,Hot Cue 1
+PAD2_HotCue,,Pad,,902B,912B,,,,,,,,Fast;,Hot Cue 2
+PAD3_HotCue,,Pad,,902C,912C,,,,,,,,Fast;,Hot Cue 3
+Load,,Button,,9223,9224,,,,,,,,Fast;,Load
+TempoSlider,,KnobSlider,,B01B,B111,,,,,,,,,TempoSlider
+Gain,,KnobSlider,,B011,B11C,,,,,,,,,Gain
+EQHigh,,KnobSlider,,B012,B113,,,,,,,,,EQHigh
+EQMid,,KnobSlider,,B013,B112,,,,,,,,,EQMid
+EQLow,,KnobSlider,,B014,B115,,,,,,,,,EQLow
+ChannelFader,,KnobSlider,,B01C,B116,,,,,,,,,ChannelFader
+CrossFader,,KnobSlider,B410,,,,,,,,,,,CrossFader
+CFXParameterCH1,,KnobSlider,B01A,,,,,,,,,,,CFXParameterCH1
+CFXParameterCH2,,KnobSlider,B11B,,,,,,,,,,,CFXParameterCH2
